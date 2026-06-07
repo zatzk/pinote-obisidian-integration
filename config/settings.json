@@ -1,0 +1,32 @@
+{
+  "theme": "dark",
+  "newNoteDirectory": "",
+  "noteGlassEffectWindows": "mica",
+  "noteGlassEffectMacos": true,
+  "editorFontFamily": "system",
+  "editorFontSize": 10,
+  "editorLineHeight": 1.2,
+  "editorPaddingX": 10,
+  "editorPaddingY": 10,
+  "launchAtStartup": false,
+  "hideNoteWindowsFromTaskbar": true,
+  "contextMenuFollowNoteOpacity": false,
+  "wheelResizeModifier": "alt",
+  "wheelOpacityModifier": "ctrl",
+  "dragMouseButton": "middle",
+  "openWithPinoteContextMenu": false,
+  "defaultMarkdownOpenWithPinote": false,
+  "pendingUpdatePromptVersion": "",
+  "dismissedUpdateVersion": "",
+  "shortcuts": {
+    "newNote": "",
+    "restoreWindow": "",
+    "showAllHiddenWindows": "",
+    "toggleVisibleWindows": "",
+    "toggleAlwaysOnTop": "",
+    "toggleReadOnly": "",
+    "toggleTheme": "",
+    "hideWindow": "Escape",
+    "closeWindow": "Ctrl+Shift+W"
+  }
+}
